@@ -1,0 +1,3 @@
+exp_schema,participant,group,order,preferred_version,preferred_condition
+1,sim_expert_1,habitue,0,Version 1,Fixed
+1,sim_expert_2,habitue,1,Version 1,FlowBased

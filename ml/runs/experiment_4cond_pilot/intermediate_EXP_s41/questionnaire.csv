@@ -1,0 +1,11 @@
+exp_schema,participant,group,order,block,version,condition,competence_successful,competence_skilful,flow_forgot,flow_absorbed,tension_frustrated,tension_irritable,challenge_challenged,challenge_effort,negative_bored,negative_tiresome,positive_content,positive_good,balance,continue,noticed,control
+2,sim_intermediate_1,occasionnel,3,1,Version 1,ItemsOnline,1,0,2,3,3,2,1,4,0,3,0,1,1,4,3,3
+2,sim_intermediate_1,occasionnel,3,2,Version 2,Fixed,1,3,3,3,4,0,0,1,3,0,3,1,4,4,2,3
+2,sim_intermediate_1,occasionnel,3,3,Version 3,ItemsPlacebo,3,0,4,4,4,0,2,2,1,4,3,1,2,3,3,2
+2,sim_intermediate_1,occasionnel,3,4,Version 4,FlowBased,1,1,2,0,1,3,1,0,4,0,4,2,3,0,0,1
+2,sim_intermediate_2,occasionnel,0,1,Version 1,Fixed,1,2,1,4,4,3,1,0,0,2,4,2,3,4,0,2
+2,sim_intermediate_2,occasionnel,0,2,Version 2,FlowBased,1,0,2,1,1,1,0,3,4,4,3,0,0,4,1,4
+2,sim_intermediate_2,occasionnel,0,3,Version 3,ItemsOnline,2,1,0,0,1,2,1,2,1,0,0,1,2,3,0,0
+2,sim_intermediate_2,occasionnel,0,4,Version 4,ItemsPlacebo,4,4,1,4,3,4,3,4,2,3,0,0,0,0,0,1
+2,sim_intermediate_3,occasionnel,1,1,Version 1,FlowBased,0,4,2,4,4,0,4,3,4,0,1,1,3,0,0,3
+2,sim_intermediate_3,occasionnel,1,2,Version 2,ItemsPlacebo,3,1,0,2,1,1,3,3,0,2,3,1,1,2,0,4

@@ -1,0 +1,11 @@
+exp_schema,participant,group,order,block,version,condition,start_level,end_level,seconds,runs,mean_run_s,best_score,hazards,failures,fail_rate
+1,sim_intermediate_1,occasionnel,3,1,Version 1,ItemsOnline,0.5,0.5,120.011,2,14.258,1340,30,1,0.033
+1,sim_intermediate_1,occasionnel,3,2,Version 2,Fixed,0.5,0.5,120.011,6,16.722,1900,32,5,0.156
+1,sim_intermediate_1,occasionnel,3,3,Version 3,ItemsPlacebo,0.5,0.5,120.011,8,13.875,1730,30,7,0.233
+1,sim_intermediate_1,occasionnel,3,4,Version 4,FlowBased,0.5,0.2,120.011,5,18.033,3040,24,4,0.167
+1,sim_intermediate_2,occasionnel,0,1,Version 1,Fixed,0.5,0.5,120.011,6,19.228,1770,31,5,0.161
+1,sim_intermediate_2,occasionnel,0,2,Version 2,FlowBased,0.5,0.45,120.011,3,32.894,3080,28,2,0.071
+1,sim_intermediate_2,occasionnel,0,3,Version 3,ItemsOnline,0.5,0.35,120.011,4,14.779,1630,27,3,0.111
+1,sim_intermediate_2,occasionnel,0,4,Version 4,ItemsPlacebo,0.5,0.5,120.011,4,20.287,3210,34,3,0.088
+1,sim_intermediate_3,occasionnel,1,1,Version 1,FlowBased,0.5,0.4,120.011,4,24.275,2790,28,3,0.107
+1,sim_intermediate_3,occasionnel,1,2,Version 2,ItemsPlacebo,0.5,0.5,120.011,6,18.119,1980,32,5,0.156

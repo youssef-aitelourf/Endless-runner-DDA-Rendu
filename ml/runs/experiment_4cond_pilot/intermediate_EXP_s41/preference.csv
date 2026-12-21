@@ -1,0 +1,3 @@
+exp_schema,participant,group,order,preferred_version,preferred_condition
+1,sim_intermediate_1,occasionnel,3,Version 1,ItemsOnline
+1,sim_intermediate_2,occasionnel,0,Version 1,Fixed

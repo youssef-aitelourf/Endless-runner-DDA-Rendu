@@ -1,0 +1,5 @@
+schema,participant,app_run,run,game_mode,item_id,kind,intensity,policy,offer_t,offer_x,level_at_offer,pre_streak,pre_success_rate,pre_avg_reaction,pre_short_runs_last3,pre_last_run_s,decision,decision_t,level_target_after,post_hazards,post_success_rate,post_avg_reaction,post_died,post_complete,p_accept_pred,p_risk_pred
+3,bot_novice,20261217_161553,1,Items,1,Plus,0.2,ml,10.1,62.655,0.35,1,1,1.617,0,-1,Ignored,13.15,0.35,6,1,1.328,0,1,0.139,0.492
+3,bot_novice,20261217_161553,1,Items,2,Minus,0.05,ml,21.717,115.764,0.35,4,1,1.396,0,-1,Accepted,22.916,0.3,6,1,1.306,0,1,0.133,0.562
+3,bot_novice,20261217_161553,1,Items,3,Plus,0.05,ml,33.433,167.099,0.3,7,1,1.306,0,-1,Accepted,34.533,0.35,4,0.75,1.228,1,0,0.099,0.545
+3,bot_novice,20261217_161553,1,Items,4,Plus,0.2,ml,45.099,220.125,0.35,10,1,1.347,0,-1,Ignored,47.933,0.35,1,0,,1,0,0.072,0.332

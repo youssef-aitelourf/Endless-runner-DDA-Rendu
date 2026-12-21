@@ -1,0 +1,15 @@
+exp_schema,participant,group,order,preferred_version,preferred_condition
+1,sim_novice_1,debutant,0,Version 2,FlowBased
+1,sim_novice_2,debutant,1,Version 1,FlowBased
+1,sim_novice_3,debutant,0,Version 1,Fixed
+1,sim_novice_4,debutant,1,Version 2,Fixed
+1,sim_novice_5,debutant,0,Version 1,Fixed
+1,sim_novice_6,debutant,1,Version 2,Fixed
+1,sim_novice_7,debutant,0,Version 1,Fixed
+1,sim_novice_8,debutant,1,Version 1,FlowBased
+1,sim_novice_9,debutant,0,Version 2,FlowBased
+1,sim_novice_10,debutant,0,Version 2,FlowBased
+1,sim_novice_11,debutant,1,Version 1,FlowBased
+1,sim_novice_12,debutant,0,Version 2,FlowBased
+1,sim_novice_13,debutant,1,Version 1,FlowBased
+1,sim_novice_14,debutant,0,Version 2,FlowBased

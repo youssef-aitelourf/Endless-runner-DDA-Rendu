@@ -1,0 +1,15 @@
+exp_schema,participant,group,order,preferred_version,preferred_condition
+1,sim_intermediate_1,occasionnel,1,Version 2,Fixed
+1,sim_intermediate_2,occasionnel,0,Version 1,Fixed
+1,sim_intermediate_3,occasionnel,1,Version 1,FlowBased
+1,sim_intermediate_4,occasionnel,0,Version 2,FlowBased
+1,sim_intermediate_5,occasionnel,1,Version 1,FlowBased
+1,sim_intermediate_6,occasionnel,0,Version 2,FlowBased
+1,sim_intermediate_7,occasionnel,1,Version 1,FlowBased
+1,sim_intermediate_8,occasionnel,0,Version 1,Fixed
+1,sim_intermediate_9,occasionnel,1,Version 2,Fixed
+1,sim_intermediate_10,occasionnel,1,Version 2,Fixed
+1,sim_intermediate_11,occasionnel,0,Version 1,Fixed
+1,sim_intermediate_12,occasionnel,1,Version 2,Fixed
+1,sim_intermediate_13,occasionnel,0,Version 1,Fixed
+1,sim_intermediate_14,occasionnel,1,Version 2,Fixed
