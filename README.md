@@ -45,15 +45,15 @@ Le jeu se construit entièrement par code au démarrage (`GameBootstrap`) : la s
 
 ### Vidéos de démonstration
 
-`docs/demos/` contient cinq vidéos (≈ 1 min chacune, jouées par les joueurs simulés) :
+`docs/demos/` contient cinq vidéos (≈ 1 min chacune, jouées par les joueurs simulés). Cliquer sur un aperçu ou un nom pour ouvrir la vidéo complète ; elles sont aussi téléchargeables depuis la page [Releases](https://github.com/youssef-aitelourf/Endless-runner-DDA-Rendu/releases/latest).
 
-| Vidéo | Contenu |
-|---|---|
-| `01_modeA_flow_novice.mp4` | Mode A, régulateur Flow, profil novice : le niveau reste bas |
-| `02_modeA_flow_expert.mp4` | Mode A, régulateur Flow, profil expert : le niveau monte de 0,25 à 0,45 |
-| `03_modeA_fixe_novice.mp4` | Mode A, difficulté fixe (0,5), profil novice |
-| `04_modeB_items.mp4` | Mode B, politique Online, items (+)/(−) |
-| `05_experience.mp4` | Écrans du mode expérience (inscription, consignes, questionnaire, préférence) |
+| Aperçu | Vidéo | Contenu |
+|---|---|---|
+| [![01_modeA_flow_novice](docs/demos/apercus/01_modeA_flow_novice.gif)](docs/demos/01_modeA_flow_novice.mp4) | [`01_modeA_flow_novice.mp4`](docs/demos/01_modeA_flow_novice.mp4) | Mode A, régulateur Flow, profil novice : le niveau reste bas |
+| [![02_modeA_flow_expert](docs/demos/apercus/02_modeA_flow_expert.gif)](docs/demos/02_modeA_flow_expert.mp4) | [`02_modeA_flow_expert.mp4`](docs/demos/02_modeA_flow_expert.mp4) | Mode A, régulateur Flow, profil expert : le niveau monte de 0,25 à 0,45 |
+| [![03_modeA_fixe_novice](docs/demos/apercus/03_modeA_fixe_novice.gif)](docs/demos/03_modeA_fixe_novice.mp4) | [`03_modeA_fixe_novice.mp4`](docs/demos/03_modeA_fixe_novice.mp4) | Mode A, difficulté fixe (0,5), profil novice |
+| [![04_modeB_items](docs/demos/apercus/04_modeB_items.gif)](docs/demos/04_modeB_items.mp4) | [`04_modeB_items.mp4`](docs/demos/04_modeB_items.mp4) | Mode B, politique Online, items (+)/(−) |
+| [![05_experience](docs/demos/apercus/05_experience.gif)](docs/demos/05_experience.mp4) | [`05_experience.mp4`](docs/demos/05_experience.mp4) | Écrans du mode expérience (inscription, consignes, questionnaire, préférence) |
 
 (Régénérables avec `Tools/record_demos.sh [secondes]`, qui nécessite ffmpeg.)
 
