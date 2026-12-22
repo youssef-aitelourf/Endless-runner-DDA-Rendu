@@ -46,7 +46,7 @@ net.eval()
 
 def level_params(t):
     lerp = lambda a, b: a + (b - a) * t
-    return dict(speed=lerp(5.0, 10.5), hole=lerp(2.0, 3.8), enemy_speed=lerp(1.5, 3.5),
+    return dict(speed=lerp(3.0, 7.5), hole=lerp(2.0, 3.8), enemy_speed=lerp(1.5, 3.5),
                 bw=int(round(min(3, max(1, lerp(1, 3))))), bh=1 if t < 0.45 else 2)
 
 

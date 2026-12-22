@@ -11,8 +11,6 @@ Exécutable macOS prêt à jouer (Apple Silicon et Intel) : télécharger `Endle
 double-cliquer sur `Endless Runner DDA.app`. L'application n'est pas signée : si macOS refuse de l'ouvrir, faire
 clic droit > Ouvrir, ou lancer `xattr -cr "Endless Runner DDA.app"` dans le Terminal puis réessayer.
 
-Rapport final : [`rapport/Rapport final - Endless Runner DDA.docx`](rapport/).
-Présentation de soutenance : [`presentation/Soutenance - Endless Runner DDA.pptx`](presentation/) (vidéos de démonstration intégrées).
 Vidéos de démonstration : [`docs/demos/`](docs/demos/).
 
 Depuis Unity :

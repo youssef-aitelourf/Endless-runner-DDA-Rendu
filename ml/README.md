@@ -72,12 +72,12 @@ Les données ont été régénérées après le changement de gameplay (écran q
 | MLP (32-16) | 0,740 | 0,396 | 0,4035 |
 
 **Biais de confusion (découverte importante).** Entraîné sur toutes les parties, le modèle apprenait que le risque
-*baisse* quand le niveau monte (AUC 0,69), alors que le taux d'échec observé *monte* (9 % → 30 % en niveau aléatoire).
+*baisse* quand le niveau monte (AUC 0,69), alors que le taux d'échec observé *monte* (9,5 % → 32 % en niveau aléatoire).
 Raison : quand un régulateur adapte le niveau au joueur, les bons joueurs ont des niveaux élevés et les mauvais des
 niveaux bas. Un régulateur piloté par un tel modèle ferait l'inverse de ce qu'il faut. Le modèle utilisé en jeu est donc
 entraîné uniquement sur des parties où le niveau est indépendant de la compétence (`--all` pour l'ancien comportement),
-et `level_effect.py` vérifie que P(échec) augmente avec le niveau (trou : 13,5 % → 54 %, bloc : 8,8 % → 52 %,
-ennemi : 16 % → 42 %, de 0,05 à 0,95).
+et `level_effect.py` vérifie que P(échec) augmente avec le niveau (trou : 9,7 % → 43 %, bloc : 4,5 % → 40 %,
+ennemi : 9,5 % → 32 %, de 0,05 à 0,95).
 
 **Mode B** (données non confondues `B_explore` dans `ml/data/bot_items_v2`, 1 812 items décidés, 54,7 % acceptés, `lookAhead = 10` et snapshot des variables `pre_*` à l'apparition à l'écran, délai médian décision−offre = 1,93 s) :
 
